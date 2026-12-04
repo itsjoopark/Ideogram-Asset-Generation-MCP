@@ -1,0 +1,64 @@
+{
+  "brand": "Arc'teryx",
+  "generation": {
+    "model": "ideogram-4-6",
+    "quality": "medium",
+    "magic_prompt": "off",
+    "portrait_size": "1664x2496",
+    "landscape_size": "2496x1664"
+  },
+  "model": {
+    "description": "an Asian woman in her mid twenties, a mountain athlete: lean, strong build, average height, lightly sun-weathered skin with visible natural texture, straight black hair tied back in a low ponytail, no visible makeup, calm neutral expression, looking just off camera",
+    "base_outfit": "a plain fitted black long-sleeve base-layer top, black leggings, barefoot"
+  },
+  "studio": {
+    "backdrop": "seamless light-grey studio wall and floor",
+    "lighting": "soft even diffused light, no harsh shadows",
+    "camera": "shot on an 85mm lens at eye level, sharp focus, natural colour",
+    "finish": "unretouched catalogue photography",
+    "styling": "plain black technical trousers and black approach shoes"
+  },
+  "views": {
+    "front": "Front view, standing straight, arms relaxed at the sides, jacket fully zipped, hood down, full body, centred",
+    "three_quarter": "Three-quarter view turned 45 degrees to the left, standing, one hand in a hand pocket, jacket fully zipped, hood down, full body, centred",
+    "back": "Back view facing away from camera, standing straight, arms relaxed, hood down resting on the shoulders, full body, centred",
+    "hood_up": "Front view from the waist up, hood up and cinched, jacket fully zipped to the chin, looking just off camera",
+    "detail": "Close crop from collar to waist, front view, jacket fully zipped, showing the zipper, chest logo and fabric texture in sharp detail"
+  },
+  "in_situ": {
+    "look": "Overcast, cool, desaturated light, muted blues and greys, the product the only strong colour. Real weather, creased fabric, nothing staged",
+    "camera": "35mm documentary outdoor photography, slight grain",
+    "direction": "Not posing, not looking at camera. Figure occupies about a third of the frame with a wide landscape behind",
+    "scenes": {
+      "alpine_ridge": {
+        "setting": "a wind-scoured snow ridge in the Coast Mountains at blue hour",
+        "action": "mid-stride walking uphill with trekking poles, hood up, looking toward the summit"
+      },
+      "glacier_approach": {
+        "setting": "a broad glacier under flat grey cloud, crevasses in the distance",
+        "action": "roped up and walking away from camera at a three-quarter angle, hood down, ice axe in one hand"
+      },
+      "coastal_rainforest": {
+        "setting": "a wet coastal rainforest trail in British Columbia, heavy rain, moss and cedar",
+        "action": "walking toward camera, hood up, rain beading on the shell, hands adjusting a pack strap"
+      },
+      "storm_camp": {
+        "setting": "a high alpine camp in blowing snow at dusk, a single tent glowing behind",
+        "action": "crouched fastening a tent guy-line, hood up, face turned from the wind"
+      }
+    }
+  },
+  "fidelity_rules": [
+    "Reproduce the product exactly as in the reference: same colour, panel seams, zipper positions and count, hood shape, cuffs and hem",
+    "Keep the logo at the same place, size and colour as in the reference",
+    "Add nothing to the product: no extra pockets, logos, text, patches or drawcords",
+    "Keep the person's face, hair and build unchanged"
+  ],
+  "forbidden": ["text", "watermark", "extra logos", "other brands"],
+  "qa_checklist": [
+    "Fidelity: logo position, zipper count and seam lines match the packshot side by side",
+    "Scale: hem, sleeve length and hood size match the brand's own on-model photo",
+    "Artifacts: zoom in on hands, zipper teeth, logo edges and any poles or straps",
+    "Brand fit: lighting and composition match the brand file's studio or in-situ look"
+  ]
+}
