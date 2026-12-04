@@ -41,7 +41,7 @@ here. For another client, run `node dist/src/index.js` over stdio.
 
 ```text
 create_model                       -> pick one file, e.g. workspace/models/model-...-2.png
-add_product   name="Beta AR Jacket Women's" colour="<exact colourway>"
+add_product   name="Beta AR Jacket Women's" colour="Kasumi / Moonstone"
               front=<front packshot> back=<back packshot>
               fit="regular, with room for layers" hem="below the hip"
 shoot_store_page  model_image=<chosen model> product=<slug> views=["front","three_quarter","back"]
