@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brand-assets": {
+      "command": "node",
+      "args": ["dist/src/index.js"]
+    }
+  }
+}
